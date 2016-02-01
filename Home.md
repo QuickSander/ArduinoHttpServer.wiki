@@ -1,4 +1,2 @@
 # ArduinoHttpServer
 
-## Public interface
-
