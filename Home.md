@@ -20,3 +20,8 @@
 **State retrieval:**
 * `const String& getErrorDescrition()`
 * `Stream& getStream()`
+
+## StreamHttpReply
+
+* `StreamHttpReply(Stream& stream, const String& contentType)`
+* `void send(const String& data)`
