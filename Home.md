@@ -2,7 +2,7 @@
 
 ## StreamHttpRequest
 
-Initiate parsing:
+**Initiate parsing:**
 * `bool readRequest()`
 
 **Request information:**
