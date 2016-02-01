@@ -2,6 +2,10 @@
 
 ## StreamHttpRequest
 
+
+**Construction:**
+* `StreamHttpRequest(Stream& stream)`
+
 **Initiate parsing:**
 * `bool readRequest()`
 
