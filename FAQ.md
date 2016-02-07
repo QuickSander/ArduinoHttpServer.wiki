@@ -10,6 +10,6 @@ will produce a compilation similar to the error above due to the missing capacit
 
 Either create a typedef like so:
 
-`typedef MyRequest ArduinoHttpServer::StreamHttpRequest<511>;`
+`typedef ArduinoHttpServer::StreamHttpRequest<511> MyRequest;`
 
 and use it in your function declaration and definition, or specify the capacity directly.
